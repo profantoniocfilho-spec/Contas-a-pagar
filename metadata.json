@@ -1,0 +1,6 @@
+{
+  "name": "Cash Flow Control",
+  "description": "Controle financeiro pessoal e empresarial completo com fluxo de caixa, relatórios interativos e alertas de vencimento.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
